@@ -1,0 +1,1 @@
+C trusts you with memory management — and that trust is the bug.
